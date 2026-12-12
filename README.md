@@ -84,7 +84,7 @@ Rendering happens in the browser, so `vitepress build` does not catch mermaid sy
 ## Development
 
 ```sh
-npm ci
+pnpm install
 mise run check   # node --test and tsc
 ```
 

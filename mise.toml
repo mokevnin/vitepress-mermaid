@@ -1,6 +1,7 @@
 [tools]
 node = "26"
+pnpm = "12.26.0"
 
 [tasks.check]
 description = "Tests and type check, the same set as CI"
-run = ["npm test", "npm run typecheck"]
+run = ["pnpm test", "pnpm typecheck"]
