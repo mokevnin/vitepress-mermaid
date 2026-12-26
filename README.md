@@ -13,10 +13,10 @@
 Not on npm yet; install from GitHub with a tag:
 
 ```sh
-npm i -D mermaid github:mokevnin/vitepress-mermaid#v0.1.0
+npm i -D mermaid github:mokevnin/vitepress-mermaid#v0.1.1
 ```
 
-`mermaid` (11 or 12) and `vue` 3 are peer dependencies. VitePress already brings `vue`.
+`mermaid` (11, 12 or 13) and `vue` 3 are peer dependencies. VitePress already brings `vue`.
 
 ## Setup
 
@@ -76,6 +76,8 @@ enhanceAppWithMermaid(app, {
   themeVariables: { pie1: '#e8590c' },
 })
 ```
+
+Mermaid 13 ignores `themeCSS`. Style diagrams from the site CSS instead: a class such as `node:::accent` stays on the node, so `.mermaid-diagram .node.accent rect { fill: #f6f1e7 }` works.
 
 ## Checking diagrams
 

@@ -1,6 +1,6 @@
 {
   "name": "@mokevnin/vitepress-mermaid",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Mermaid diagrams and charts for VitePress: a markdown-it fence plugin and a client-only Vue component with dark mode support",
   "keywords": [
     "vitepress",
@@ -38,13 +38,13 @@
     "typecheck": "tsc -p ."
   },
   "peerDependencies": {
-    "mermaid": "^11.0.0 || ^12.0.0",
+    "mermaid": "^11.0.0 || ^12.0.0 || ^13.0.0",
     "vue": "^3.4.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
     "markdown-it": "^15.0.3",
-    "mermaid": "^12.3.0",
+    "mermaid": "^13.0.0",
     "typescript": "^7.0.2",
     "vue": "^3.5.45"
   }
